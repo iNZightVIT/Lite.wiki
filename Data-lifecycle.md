@@ -1,0 +1,1 @@
+When importing data into Lite, the file is stored in a temporary location on the server so it can be read into R.
