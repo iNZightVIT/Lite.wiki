@@ -14,7 +14,8 @@ When importing data into Lite, the file is stored in a temporary location on the
 
 **NOTE**: this behavior will be updated to delete the file after import
 
-## Import data via GET parameters (e.g., `?url=https://someplace.com/myfile.csv`)
+## Import data via GET parameters 
+e.g., `?url=https://someplace.com/myfile.csv`
 
 1. URL gets downloaded as a temporary file
 2. File gets read into R
